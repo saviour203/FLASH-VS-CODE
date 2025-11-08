@@ -1,0 +1,9 @@
+# matplotlib_hist2.pyplot
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+x = np.random.normal(170, 10, 250)
+
+plt.hist(x, width= 0.5, color= 'red')
+plt.show()

@@ -1,0 +1,11 @@
+# matplotlib_bar1.pyplot
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+x = np.array(['A', 'B', 'C', 'D'])
+y = np.array([3, 8, 1, 10])
+
+plt.barh(x,y, color = '#31c936ff', height = 0.1)
+plt.show()
+

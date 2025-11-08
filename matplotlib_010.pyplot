@@ -1,0 +1,15 @@
+# matplotlib_010.pyplot
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+x = np.array([1,2,3,4,5])
+y = np.array([1,2,3,4,5])
+tu = np.array([10,17,20,20,18])
+mu = np.array([10,7,3,0,-2])
+
+plt.title('Total Utility')
+plt.xlabel('Quantity')
+plt.ylabel('Price')
+plt.plot(tu)
+plt.show()

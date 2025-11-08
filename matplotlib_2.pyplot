@@ -1,0 +1,22 @@
+# matplotlib_2.pyplot
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.array([2010,2011,2012,2013,2014,2015,2016])
+y = np.array([100,200,300,400,500,600,700])
+xpoint = np.array([2010,2011,2012,2013,2014,2015])
+ypoint = np.array([700,600,500,400,300,200])
+xp = np.array([2010,2011,2013,2014,2015])
+yp = np.array([700,400,300,450,-100])
+
+
+plt.title("SALES")
+plt.xlabel("Year")
+plt.ylabel("Sales(millions)")
+
+plt.plot(x,y)
+plt.plot(xpoint,ypoint)
+plt.plot(xp,yp)
+plt.plot()
+plt.show()

@@ -1,0 +1,15 @@
+# matplotlib_1.pyplot
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.array([0,2,4,6,8,3,5,7,11,13])
+y = np.array([0,2,3,4,5,6,7,8,9,13])
+
+plt.title('mango consumption')
+plt.xlabel('youth consumption')
+plt.ylabel('adult consumption')
+
+plt.plot(x,y)
+plt.plot()
+plt.show()

@@ -1,0 +1,9 @@
+# matplotlib_5.pyplot
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+y = np.array([3,8,1,10,5,7])
+
+plt.plot(y)
+plt.show()

@@ -1,0 +1,26 @@
+# birth_day.py
+name = input("What's your name? ")
+birth_year = input("Birth year: ")
+birth_month = input("Birth month: ")
+birth_day = input("Birth day: ")
+age = 2025 - int(birth_year)
+month = 10 - int(birth_month)
+day = 24 - int(birth_day)
+age_1 = 2025 - float(birth_year)
+age_2 = 2025j - bool(birth_year)
+msg = f'[{name}] [{birth_year}] [{birth_month}] [{birth_day}] is your date of birth'
+
+# print personalized message
+print(name)
+print(birth_year)
+print(birth_month)
+print(birth_day)
+print(age)
+print(age_1)
+print(age_2)
+print("You are welcome to python programming")
+print(msg)
+print("You are 22 years of age as at 24-10-2025")
+print(type(age))
+print(type(age_1))
+print(type(age_2))
